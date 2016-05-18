@@ -1,3 +1,4 @@
 Welcome to the nextgendata wiki!
 
-[[Design Goals]]
+[[Design Goals and Features]]
+[[Development Environment Setup]]
