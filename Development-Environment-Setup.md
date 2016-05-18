@@ -1,7 +1,7 @@
 1. Download and install Git - https://git-scm.com/downloads (64 bit - https://github.com/git-for-windows/git/releases/download/v2.8.1.windows.1/Git-2.8.1-64-bit.exe) Used all default install options 
-2. Download and install Java JDK - (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (64 bit - http://download.oracle.com/otn-pub/java/jdk/8u91-b14/jdk-8u91-windows-x64.exe) Used all default install options 
+2. Download and install Java JDK - (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) Used all default install options 
 3. Download and install Scala (http://www.scala-lang.org/download/)
-4. Download winutils.exe and setup HADOOP_HOME (https://slack-redir.net/link?url=https%3A%2F%2Fblogs.msdn.microsoft.com%2Farsen%2F2016%2F02%2F09%2Fresolving-spark-1-6-0-java-lang-nullpointerexception-not-found-value-sqlcontext-error-when-running-spark-shell-on-windows-10-64-bit%2F&v=3)
+4. Download winutils.exe and setup HADOOP_HOME (https://blogs.msdn.microsoft.com/arsen/2016/02/09/resolving-spark-1-6-0-java-lang-nullpointerexception-not-found-value-sqlcontext-error-when-running-spark-shell-on-windows-10-64-bit/)
 5. Download and install community edition of IntelliJ - https://www.jetbrains.com/idea/download/index.html#section=windowsUsed all default install options 
 6. On first launch:
   1. Selected "I do not have a previous version of IntelliJ..."
