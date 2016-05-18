@@ -8,6 +8,7 @@ Design Goals
   - Source will encapsulate join and filter rules
   - Mapping will contain the composition of generic and feed specific rules
   - Target will handle house keeping and other generic rules
+* Data pipeline architecture that can operate with batch and streams
 
 Features
 * Logging
